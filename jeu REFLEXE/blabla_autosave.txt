@@ -1,0 +1,23 @@
+# Titre de la page
+afficher "Mini Calculatrice" taille 30 couleur jaune centré
+
+# On demande au joueur le premier nombre
+afficher "Nombre 1 :" couleur blanc taille 18
+afficher input: variable nb1   # L’input stocke automatiquement la valeur dans nb1
+
+# On demande l’opérateur (+, -, *, /)
+afficher "Opérateur (+ - * /) :" couleur blanc taille 18
+afficher input: variable op     # La variable op contient ce que l’utilisateur tape
+
+# On demande le deuxième nombre
+afficher "Nombre 2 :" couleur blanc taille 18
+afficher input: variable nb2    # nb2 = deuxième valeur tapée
+
+# Le bouton qui va lancer le calcul
+afficher bouton "Calculer" centré
+
+# Quand on clique sur "Calculer", on fait le calcul
+quand bouton "Calculer" cliqué :
+    action : calculer nb1 op nb2
+    # Le compilateur génère automatiquement la logique pour : nb1 [op] nb2
+    # Exemple → 7 * 3 = 21

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Calculatrice</title>
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <p style="font-size:30px; color:yellow; text-align:center;">Mini Calculatrice</p>
+    <p style="color:white; font-size:18px;">Nombre 1 :</p>
+    <input id="input_nb1" type="number" onchange="nb1=this.value">
+    <p style="color:white; font-size:18px;">Opérateur (+ - * /) :</p>
+    <input id="input_op" type="text" onchange="op=this.value">
+    <p style="color:white; font-size:18px;">Nombre 2 :</p>
+    <input id="input_nb2" type="number" onchange="nb2=this.value">
+    <button id="btn_Calculer">Calculer</button>
+    <script>
+        let nb1, nb2, op;
+        document.getElementById('btn_Calculer').onclick = function() {
+            if (nb1 !== undefined && nb2 !== undefined && op) {
+                let result;
+                switch (op) {
+                    case '+': result = parseFloat(nb1) + parseFloat(nb2); break;
+                    case '-': result = parseFloat(nb1) - parseFloat(nb2); break;
+                    case '*': result = parseFloat(nb1) * parseFloat(nb2); break;
+                    case '/': result = parseFloat(nb1) / parseFloat(nb2); break;
+                    default: alert('Opérateur invalide');
+                }
+                if (result !== undefined) {
+                    alert(result);
+                }
+            }
+        };
+    </script>
+</body>
+</html>

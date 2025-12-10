@@ -1,0 +1,384 @@
+{
+  "id": "lvl_1764953039894_9324",
+  "name": "Mon niveau",
+  "author": {
+    "pseudo": "BibliTechLab",
+    "password_hash": "28441c821791fd8b8b06d509a9d7e6fb8d65d7d75cbf61a78a3618f2a01029e3"
+  },
+  "size": "Petit",
+  "objects": [
+    {
+      "type": "tri",
+      "x": 230,
+      "lane": 21,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "tri",
+      "x": 330,
+      "lane": 18,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "tri",
+      "x": 400,
+      "lane": 21,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "tri",
+      "x": 460,
+      "lane": 18,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "tri",
+      "x": 510,
+      "lane": 22,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "tri",
+      "x": 690,
+      "lane": 22,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "laser",
+      "x": 690,
+      "lane": 20,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "laser",
+      "x": 530,
+      "lane": 18,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "laser",
+      "x": 330,
+      "lane": 22,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "laser",
+      "x": 390,
+      "lane": 18,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "laser",
+      "x": 570,
+      "lane": 22,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 510,
+      "lane": 15,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 510,
+      "lane": 25,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 510,
+      "lane": 13,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 500,
+      "lane": 11,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 500,
+      "lane": 9,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "pulse",
+      "x": 110,
+      "lane": 11,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 500,
+      "lane": 24,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 520,
+      "lane": 23,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 510,
+      "lane": 9,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 500,
+      "lane": 10,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 500,
+      "lane": 11,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 500,
+      "lane": 12,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 500,
+      "lane": 12,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 510,
+      "lane": 13,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 510,
+      "lane": 15,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 510,
+      "lane": 14,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 510,
+      "lane": 14,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 510,
+      "lane": 14,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 500,
+      "lane": 12,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 500,
+      "lane": 11,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 500,
+      "lane": 11,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 500,
+      "lane": 10,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 510,
+      "lane": 23,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 510,
+      "lane": 23,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 510,
+      "lane": 23,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 510,
+      "lane": 24,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 510,
+      "lane": 24,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 510,
+      "lane": 25,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 510,
+      "lane": 25,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "turret",
+      "x": 510,
+      "lane": 25,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "tri",
+      "x": 250,
+      "lane": 18,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "tri",
+      "x": 270,
+      "lane": 21,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "tri",
+      "x": 340,
+      "lane": 21,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "tri",
+      "x": 300,
+      "lane": 18,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "tri",
+      "x": 370,
+      "lane": 18,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "tri",
+      "x": 570,
+      "lane": 18,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "tri",
+      "x": 410,
+      "lane": 18,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "tri",
+      "x": 670,
+      "lane": 18,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "tri",
+      "x": 630,
+      "lane": 22,
+      "ori": "up",
+      "custom_y": 0
+    },
+    {
+      "type": "tri",
+      "x": 440,
+      "lane": 22,
+      "ori": "up",
+      "custom_y": 0
+    }
+  ],
+  "length": 2800,
+  "difficulty_votes": {
+    "Facile": 0,
+    "Moyen": 0,
+    "Dur": 0,
+    "Extra": 0,
+    "Mega": 0,
+    "Insane": 0,
+    "Extreme": 0,
+    "AUTO": 0
+  },
+  "created_at": 1764953043.5110807,
+  "updated_at": 1764953043.5110807,
+  "bg_theme": 6,
+  "speed_mul": 1.0,
+  "light_mode": false
+}

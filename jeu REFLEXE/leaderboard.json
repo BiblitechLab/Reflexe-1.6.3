@@ -1,0 +1,192 @@
+[
+  {
+    "pseudo": "BibliTechLab",
+    "score": 5559,
+    "seed": 1337,
+    "ts": 1764519426.1218896,
+    "sig": "186f88fcb705ab8c22a490c4858d840fbf077ea268041946b8112fe4c299d135",
+    "replay": "",
+    "created": 1,
+    "finished": 0
+  },
+  {
+    "pseudo": "BibliTechLab",
+    "score": 4013,
+    "seed": 1337,
+    "ts": 1764757788.2635233,
+    "sig": "a9de141eed1199ba6d9865d6058465b150f6131fe15ff2bdae58fbee762d4062",
+    "replay": "",
+    "created": 2,
+    "finished": 0
+  },
+  {
+    "pseudo": "BibliTechLab",
+    "score": 3836,
+    "seed": 1337,
+    "ts": 1765009552.051448,
+    "sig": "65e7d7b94a9090f54b26b8f1bb513c7a7e33908ee08e4676404882ae3ce2b5af",
+    "replay": "",
+    "created": 4,
+    "finished": 0
+  },
+  {
+    "pseudo": "BibliTechLab",
+    "score": 2200,
+    "seed": 1765129227,
+    "ts": 1765129324.698142,
+    "sig": "e491a7754f2df6d00eeed4d48c0e82b17bf648e918a3a3558d6c31c9031283ad",
+    "replay": "",
+    "created": 4,
+    "finished": 0
+  },
+  {
+    "pseudo": "BibliTechLab",
+    "score": 2120,
+    "seed": 1337,
+    "ts": 1765112337.5366619,
+    "sig": "bbe5f7fbfcca42445b0fc83e8209a735b06fc1ae680f8f1ff30eba3c17187511",
+    "replay": "",
+    "created": 4,
+    "finished": 0
+  },
+  {
+    "pseudo": "BibliTechLab",
+    "score": 1822,
+    "seed": 1765129227,
+    "ts": 1765129353.5635664,
+    "sig": "c6bf85a1c36a45fd7798fc86c77c0b48494cad508ce714364071ea97697b590c",
+    "replay": "",
+    "created": 4,
+    "finished": 0
+  },
+  {
+    "pseudo": "BibliTechLab",
+    "score": 1733,
+    "seed": 1337,
+    "ts": 1765112025.5302887,
+    "sig": "e0703f853d18302fecd93db89e328b2c915e1de23b549da412feb919563648b9",
+    "replay": "",
+    "created": 4,
+    "finished": 0
+  },
+  {
+    "pseudo": "BibliTechLab",
+    "score": 1306,
+    "seed": 1337,
+    "ts": 1764693447.3609025,
+    "sig": "91823741d9c5caa432dd47d591d897825f4758ac8777ff7eadccb8bf70b33910",
+    "replay": "",
+    "created": 2,
+    "finished": 0
+  },
+  {
+    "pseudo": "BibliTechLab",
+    "score": 1103,
+    "seed": 1337,
+    "ts": 1764757831.6855037,
+    "sig": "2e6dd22d2322d9733baf600e3e033381efe09dc5ea1c3886d1738088f604efde",
+    "replay": "",
+    "created": 2,
+    "finished": 0
+  },
+  {
+    "pseudo": "BibliTechLab",
+    "score": 1024,
+    "seed": 1337,
+    "ts": 1764781816.9606695,
+    "sig": "4053da216507dd1a4c9adf2eda8483e537d982ae4a92261d5e3ad6910ab27e68",
+    "replay": "",
+    "created": 2,
+    "finished": 0
+  },
+  {
+    "pseudo": "BibliTechLab",
+    "score": 992,
+    "seed": 1337,
+    "ts": 1764780393.587965,
+    "sig": "390e445ee9f03609608071a7adfb8c406df56fc6d0aac712bb2697c93fb40334",
+    "replay": "",
+    "created": 2,
+    "finished": 0
+  },
+  {
+    "pseudo": "BibliTechLab",
+    "score": 874,
+    "seed": 1337,
+    "ts": 1764875514.1997883,
+    "sig": "4eb41780e9afe5cba930a43994187b420fd46ddc9ecc90eb2a4ad53a8e21ead7",
+    "replay": "",
+    "created": 2,
+    "finished": 0
+  },
+  {
+    "pseudo": "BibliTechLab",
+    "score": 766,
+    "seed": 1337,
+    "ts": 1764875537.5600388,
+    "sig": "a3f5385d4a268cf0150c9c9209f9b7148194612e79d6609e781c1a52b9148924",
+    "replay": "",
+    "created": 2,
+    "finished": 0
+  },
+  {
+    "pseudo": "BibliTechLab",
+    "score": 615,
+    "seed": 1337,
+    "ts": 1764781840.529973,
+    "sig": "c156e98fabdad5e7675cdd5f1ded1badcf5f006a388201f1e50b4e80b26377b0",
+    "replay": "",
+    "created": 2,
+    "finished": 0
+  },
+  {
+    "pseudo": "BibliTechLab",
+    "score": 432,
+    "seed": 1337,
+    "ts": 1764781827.5478156,
+    "sig": "97de895270548c94d0bf0a74c2f2285484b012eef926ba182965716f9b5c4606",
+    "replay": "",
+    "created": 2,
+    "finished": 0
+  },
+  {
+    "pseudo": "BibliTechLab",
+    "score": 201,
+    "seed": 1337,
+    "ts": 1765116119.8386748,
+    "sig": "7f591d191af8bc2d6c22b7209d181f8242e7c8294675a0e9088bb29c7f460a18",
+    "replay": "",
+    "created": 4,
+    "finished": 0
+  },
+  {
+    "pseudo": "BibliTechLab",
+    "score": 201,
+    "seed": 1337,
+    "ts": 1765129214.5287807,
+    "sig": "7f591d191af8bc2d6c22b7209d181f8242e7c8294675a0e9088bb29c7f460a18",
+    "replay": "",
+    "created": 4,
+    "finished": 0
+  },
+  {
+    "pseudo": "BibliTechLab",
+    "score": 151,
+    "seed": 1337,
+    "ts": 1764519826.744512,
+    "sig": "6c0cf6e582a0e8eaec24608d15905ddf45c2e9693fd49147b9ceadb484566ad2",
+    "replay": "",
+    "created": 2,
+    "finished": 0
+  },
+  {
+    "pseudo": "BibliTechLab",
+    "score": 98,
+    "seed": 1337,
+    "ts": 1764781844.2081034,
+    "sig": "6212fd2208f6805863cffff15545a3fe3146bca27f6bb4e9e7f5d846810d47ef",
+    "replay": "",
+    "created": 2,
+    "finished": 0
+  }
+]
